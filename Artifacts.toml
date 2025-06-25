@@ -1,607 +1,607 @@
 [[Libxc_GPU]]
 arch = "x86_64"
 cuda = "11.8"
-git-tree-sha1 = "aa3a381cd840b405f0bc03a97f13acb318547f80"
+git-tree-sha1 = "e725db70d3b5f6b9522dbab31b6d09212fb042a5"
 lazy = true
 libc = "glibc"
 libgfortran_version = "3.0.0"
 os = "linux"
 
     [[Libxc_GPU.download]]
-    sha256 = "4a8e0670bda1fbfd630a7f7740dab9be26a210ba08f796f106c10d1b7608783c"
-    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+1/Libxc_GPU.v7.0.0.x86_64-linux-gnu-libgfortran3-cuda+11.8.tar.gz"
+    sha256 = "d68c082ebe839c725e13e6c0b87626f207b82323d5d216ce1a9ed972ea92123d"
+    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+2/Libxc_GPU.v7.0.0.x86_64-linux-gnu-libgfortran3-cuda+11.8.tar.gz"
 [[Libxc_GPU]]
 arch = "x86_64"
 cuda = "11.8"
-git-tree-sha1 = "668c3ec3222b01d8cc816c106d5b9711209270e8"
+git-tree-sha1 = "da57a2e0286a17b62f37f8d2256500f063331cc4"
 lazy = true
 libc = "glibc"
 libgfortran_version = "4.0.0"
 os = "linux"
 
     [[Libxc_GPU.download]]
-    sha256 = "9513f7eea938784ba978306f4207edf5fa9c41a01e814d3e7ebd4b9a19a788a2"
-    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+1/Libxc_GPU.v7.0.0.x86_64-linux-gnu-libgfortran4-cuda+11.8.tar.gz"
+    sha256 = "0724a6d812df373a1991b2edf51e4479fc00c5011b1383958b145d0cef4c6239"
+    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+2/Libxc_GPU.v7.0.0.x86_64-linux-gnu-libgfortran4-cuda+11.8.tar.gz"
 [[Libxc_GPU]]
 arch = "x86_64"
 cuda = "11.8"
-git-tree-sha1 = "c6072a9223ef798447919daf4483082759443e5e"
+git-tree-sha1 = "7ae1ff1c18298f79bc41d8d15089f283d08c0811"
 lazy = true
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[Libxc_GPU.download]]
-    sha256 = "c2d04f4051fdf393942c3f376bae88fc6fc3d8d760849e9493e43cf050da6bcb"
-    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+1/Libxc_GPU.v7.0.0.x86_64-linux-gnu-libgfortran5-cuda+11.8.tar.gz"
+    sha256 = "102862469b586c23de11e8bc4111c69e98c8a6dbec3769374bf68446f9a9d112"
+    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+2/Libxc_GPU.v7.0.0.x86_64-linux-gnu-libgfortran5-cuda+11.8.tar.gz"
 [[Libxc_GPU]]
 arch = "aarch64"
 cuda = "11.8"
 cuda_platform = "jetson"
-git-tree-sha1 = "2cda8c9ea27d6f8aa3e1427210f972bb72d15e1e"
+git-tree-sha1 = "e6048848f2baca521eff9ec3b14d8742c4ce917a"
 lazy = true
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[Libxc_GPU.download]]
-    sha256 = "b3dcdf54f4dbe2bafdae98bd422f2455fb1b398adae7670acd40f7080ef18718"
-    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+1/Libxc_GPU.v7.0.0.aarch64-linux-gnu-libgfortran5-cuda_platform+jetson-cuda+11.8.tar.gz"
+    sha256 = "99298c911f04a20e954fb0c4f2e2c5ef3fbdb2d7365ffcdbccc0eca43f06b6a3"
+    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+2/Libxc_GPU.v7.0.0.aarch64-linux-gnu-libgfortran5-cuda_platform+jetson-cuda+11.8.tar.gz"
 [[Libxc_GPU]]
 arch = "aarch64"
 cuda = "11.8"
 cuda_platform = "sbsa"
-git-tree-sha1 = "3b20c5cfee5ca8afbe52fe205952c4ada131cc07"
+git-tree-sha1 = "51fbdbacd34224ce37db541f902b2fe6b8f329eb"
 lazy = true
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[Libxc_GPU.download]]
-    sha256 = "539af6a4ddaa2dd2463e93b4a53acd167c819916b4680ef0a3c83feefb55774d"
-    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+1/Libxc_GPU.v7.0.0.aarch64-linux-gnu-libgfortran5-cuda_platform+sbsa-cuda+11.8.tar.gz"
+    sha256 = "60c169e94f4251ff32fc1d5c9bb79a109bdf7076cdd272f5e7a845c13214c8cc"
+    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+2/Libxc_GPU.v7.0.0.aarch64-linux-gnu-libgfortran5-cuda_platform+sbsa-cuda+11.8.tar.gz"
 [[Libxc_GPU]]
 arch = "x86_64"
 cuda = "12.0"
-git-tree-sha1 = "5b215c057aaac7f26eb193f6194990967d4350b7"
+git-tree-sha1 = "78e863a6715246df392d2b552464aa179681867a"
 lazy = true
 libc = "glibc"
 libgfortran_version = "3.0.0"
 os = "linux"
 
     [[Libxc_GPU.download]]
-    sha256 = "b91f2332f6eeff8d50fd96346c0650495288a99999deb015176fdf1d573165a8"
-    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+1/Libxc_GPU.v7.0.0.x86_64-linux-gnu-libgfortran3-cuda+12.0.tar.gz"
+    sha256 = "7c543770f1001ad301a62bc8a06f5d616eb4009a0a94bfbb6e63f8015ee6c3a9"
+    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+2/Libxc_GPU.v7.0.0.x86_64-linux-gnu-libgfortran3-cuda+12.0.tar.gz"
 [[Libxc_GPU]]
 arch = "x86_64"
 cuda = "12.0"
-git-tree-sha1 = "833cbd91896e2bc6abea3856a88a9f8dd518fc5a"
+git-tree-sha1 = "54a610b9d20165e99e346c7328fd9e89a83a3e60"
 lazy = true
 libc = "glibc"
 libgfortran_version = "4.0.0"
 os = "linux"
 
     [[Libxc_GPU.download]]
-    sha256 = "3cef086f403a05ac51ca905589241a864ea0695e869f5c51db3fbfb67cef1929"
-    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+1/Libxc_GPU.v7.0.0.x86_64-linux-gnu-libgfortran4-cuda+12.0.tar.gz"
+    sha256 = "2644e881c3f24bd49500b4e471feba493eacf7dd49c297ce0bb9708f13e3c46c"
+    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+2/Libxc_GPU.v7.0.0.x86_64-linux-gnu-libgfortran4-cuda+12.0.tar.gz"
 [[Libxc_GPU]]
 arch = "x86_64"
 cuda = "12.0"
-git-tree-sha1 = "a6791fbe0496f4dad51497edebc4170cb83deb65"
+git-tree-sha1 = "3bd16ff83dc23ae55e968acc62eaec3d0e5a6eb7"
 lazy = true
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[Libxc_GPU.download]]
-    sha256 = "c5f932aa95bf83dc7572dc04a75a73f82fa11d9388e543c69e94c2c55ffef3d2"
-    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+1/Libxc_GPU.v7.0.0.x86_64-linux-gnu-libgfortran5-cuda+12.0.tar.gz"
+    sha256 = "9f5f13d9f559133755259f97757fe52af3806f34e9546514cde4dd339a336c4b"
+    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+2/Libxc_GPU.v7.0.0.x86_64-linux-gnu-libgfortran5-cuda+12.0.tar.gz"
 [[Libxc_GPU]]
 arch = "aarch64"
 cuda = "12.0"
 cuda_platform = "jetson"
-git-tree-sha1 = "aae63bdf6d81e0399d8eeccb70e2e353d33babbc"
+git-tree-sha1 = "ea9e3fea8ba1ac5af4c7f26629707c65eb5f1b28"
 lazy = true
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[Libxc_GPU.download]]
-    sha256 = "01dfa1bb4708075a98c450d42b07944fa079fe777d103ae669af0582f600bd78"
-    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+1/Libxc_GPU.v7.0.0.aarch64-linux-gnu-libgfortran5-cuda_platform+jetson-cuda+12.0.tar.gz"
+    sha256 = "406784a133857810a1d448302d115e6af8e590485782e40fe305c78e8ace507b"
+    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+2/Libxc_GPU.v7.0.0.aarch64-linux-gnu-libgfortran5-cuda_platform+jetson-cuda+12.0.tar.gz"
 [[Libxc_GPU]]
 arch = "aarch64"
 cuda = "12.0"
 cuda_platform = "sbsa"
-git-tree-sha1 = "2d1c15473b96a42e72df11133166a2998c9d89fa"
+git-tree-sha1 = "63878fa3d5a303f007d6ff9e8c42f4692d5fba3b"
 lazy = true
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[Libxc_GPU.download]]
-    sha256 = "7d9871e288517faab09ed40d6abb53b7a5f17d7844321b334338736df6c67384"
-    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+1/Libxc_GPU.v7.0.0.aarch64-linux-gnu-libgfortran5-cuda_platform+sbsa-cuda+12.0.tar.gz"
+    sha256 = "ea800662b4cdbce1575a5064129648f5861de22652fae891634285d6455344c4"
+    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+2/Libxc_GPU.v7.0.0.aarch64-linux-gnu-libgfortran5-cuda_platform+sbsa-cuda+12.0.tar.gz"
 [[Libxc_GPU]]
 arch = "x86_64"
 cuda = "12.1"
-git-tree-sha1 = "b5dff609ab9eac2dda8494147231f5a11fed4799"
+git-tree-sha1 = "080cede678ed73e6e390ce97d677ea145c571353"
 lazy = true
 libc = "glibc"
 libgfortran_version = "3.0.0"
 os = "linux"
 
     [[Libxc_GPU.download]]
-    sha256 = "637280cebb733e1f7048d5ecef1a550d05034abeb42fc2767626f2eb6fc76d70"
-    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+1/Libxc_GPU.v7.0.0.x86_64-linux-gnu-libgfortran3-cuda+12.1.tar.gz"
+    sha256 = "73451866a79f93dc819607d30e7b152ee448c0d51050f2fdc8f5f049a5939bee"
+    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+2/Libxc_GPU.v7.0.0.x86_64-linux-gnu-libgfortran3-cuda+12.1.tar.gz"
 [[Libxc_GPU]]
 arch = "x86_64"
 cuda = "12.1"
-git-tree-sha1 = "650a0ea76eed5e8a5c262d0b2b96c16bf4b7eb26"
+git-tree-sha1 = "4b5863e70c3cce4bffc265f400260b369b5b5bc5"
 lazy = true
 libc = "glibc"
 libgfortran_version = "4.0.0"
 os = "linux"
 
     [[Libxc_GPU.download]]
-    sha256 = "abeccdee2933671a9dea2ec0b28afba1beea518f7d4f02b10f15173e0d3e74bf"
-    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+1/Libxc_GPU.v7.0.0.x86_64-linux-gnu-libgfortran4-cuda+12.1.tar.gz"
+    sha256 = "058dc418ea4ed984fe7c20f253cfcfc11d5ea8b243fbd2569c805778c263ae17"
+    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+2/Libxc_GPU.v7.0.0.x86_64-linux-gnu-libgfortran4-cuda+12.1.tar.gz"
 [[Libxc_GPU]]
 arch = "x86_64"
 cuda = "12.1"
-git-tree-sha1 = "0112c7505ed86b2702c392b8e2e206e3112b5b04"
+git-tree-sha1 = "9cec3c00a7a33228ca836141970bfbb669c5178b"
 lazy = true
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[Libxc_GPU.download]]
-    sha256 = "227856a9298248ae95fd612b1b4be102b6da773eee633befb31f5daf8420113e"
-    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+1/Libxc_GPU.v7.0.0.x86_64-linux-gnu-libgfortran5-cuda+12.1.tar.gz"
+    sha256 = "04480d49eb35711c3c566471e8ae9360109fb853db0e38e8bd847549989b5ecd"
+    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+2/Libxc_GPU.v7.0.0.x86_64-linux-gnu-libgfortran5-cuda+12.1.tar.gz"
 [[Libxc_GPU]]
 arch = "aarch64"
 cuda = "12.1"
 cuda_platform = "jetson"
-git-tree-sha1 = "67264697a14a70b5906ba8c469c047db6174cea6"
+git-tree-sha1 = "06cecad362654ce689e1a1becde5570947f66dfe"
 lazy = true
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[Libxc_GPU.download]]
-    sha256 = "7a1c60a1665ed7617e032189edd2a48976f19b7abe8f2ce461ceade658f95996"
-    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+1/Libxc_GPU.v7.0.0.aarch64-linux-gnu-libgfortran5-cuda_platform+jetson-cuda+12.1.tar.gz"
+    sha256 = "6a583003205ade3451e652acd246990986f345c0c5d4969d405157db92eb8620"
+    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+2/Libxc_GPU.v7.0.0.aarch64-linux-gnu-libgfortran5-cuda_platform+jetson-cuda+12.1.tar.gz"
 [[Libxc_GPU]]
 arch = "aarch64"
 cuda = "12.1"
 cuda_platform = "sbsa"
-git-tree-sha1 = "8b53288526a5ab78f0eec5adbdfc9f4a925b28cf"
+git-tree-sha1 = "7212b377e5b03ac1d7816665af179b57d4a2c9b8"
 lazy = true
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[Libxc_GPU.download]]
-    sha256 = "c6bb34369ab983393c1c58f3c6d3ccfb23ec361086dcb8e018def13b4ceba441"
-    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+1/Libxc_GPU.v7.0.0.aarch64-linux-gnu-libgfortran5-cuda_platform+sbsa-cuda+12.1.tar.gz"
+    sha256 = "8585f3c5fa343825962084a4d716b46555f53071c04b3899c2255ef7409af170"
+    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+2/Libxc_GPU.v7.0.0.aarch64-linux-gnu-libgfortran5-cuda_platform+sbsa-cuda+12.1.tar.gz"
 [[Libxc_GPU]]
 arch = "x86_64"
 cuda = "12.2"
-git-tree-sha1 = "15eec9139c639816b9af9f5fa2a6c37b9f9a25e6"
+git-tree-sha1 = "fc02ff13f7402ec129a7c316d98709016be868cb"
 lazy = true
 libc = "glibc"
 libgfortran_version = "3.0.0"
 os = "linux"
 
     [[Libxc_GPU.download]]
-    sha256 = "247fac7485d57017673ba1d782639a1e3a6434d55be9e7c960ad9f2868dfaba9"
-    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+1/Libxc_GPU.v7.0.0.x86_64-linux-gnu-libgfortran3-cuda+12.2.tar.gz"
+    sha256 = "9379795abd826a15a056744015e7a7b09cfe9c4117f1bd280aee87b0f0accc74"
+    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+2/Libxc_GPU.v7.0.0.x86_64-linux-gnu-libgfortran3-cuda+12.2.tar.gz"
 [[Libxc_GPU]]
 arch = "x86_64"
 cuda = "12.2"
-git-tree-sha1 = "178d1bce08eead84953c8c9f2e4dd0b65c89c2ef"
+git-tree-sha1 = "d3151d9ccd27c2db939cadc761c531977ad7a1de"
 lazy = true
 libc = "glibc"
 libgfortran_version = "4.0.0"
 os = "linux"
 
     [[Libxc_GPU.download]]
-    sha256 = "466e7b94c5b3705148321e2817bc543f008254bb2f343e29d5099564e3ab927b"
-    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+1/Libxc_GPU.v7.0.0.x86_64-linux-gnu-libgfortran4-cuda+12.2.tar.gz"
+    sha256 = "8cf1a21425a63995d94f1227cd62a26f3fb8a56ffb5d099a0a315c834cb3b1b5"
+    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+2/Libxc_GPU.v7.0.0.x86_64-linux-gnu-libgfortran4-cuda+12.2.tar.gz"
 [[Libxc_GPU]]
 arch = "x86_64"
 cuda = "12.2"
-git-tree-sha1 = "d61feddfc71c2047181d904233a86bc08e0a37f3"
+git-tree-sha1 = "1b67221a43da6f327dc14b4857f33fb63a366357"
 lazy = true
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[Libxc_GPU.download]]
-    sha256 = "00d7b2180bbde12cdce020daff7b352312397f36d6679f6045e9db2b2eb27b6c"
-    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+1/Libxc_GPU.v7.0.0.x86_64-linux-gnu-libgfortran5-cuda+12.2.tar.gz"
+    sha256 = "40e18480a0242c5adb29dabcf4ee87f005a63b67c116549d5430093d84e54e05"
+    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+2/Libxc_GPU.v7.0.0.x86_64-linux-gnu-libgfortran5-cuda+12.2.tar.gz"
 [[Libxc_GPU]]
 arch = "aarch64"
 cuda = "12.2"
 cuda_platform = "jetson"
-git-tree-sha1 = "97fed949e31943ecf699dae4eb3c8c0b21fe02b1"
+git-tree-sha1 = "a9194b9c0530557f2f9168117f8149411912e9fd"
 lazy = true
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[Libxc_GPU.download]]
-    sha256 = "e8068949ab958ce6b58e4106995966b903347654d6d0ab181c73e48c76d3aeb2"
-    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+1/Libxc_GPU.v7.0.0.aarch64-linux-gnu-libgfortran5-cuda_platform+jetson-cuda+12.2.tar.gz"
+    sha256 = "cb3ec2f81a6b056149bc94947f0000e750cdabdb21588db2d35f27c6db02f1f4"
+    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+2/Libxc_GPU.v7.0.0.aarch64-linux-gnu-libgfortran5-cuda_platform+jetson-cuda+12.2.tar.gz"
 [[Libxc_GPU]]
 arch = "aarch64"
 cuda = "12.2"
 cuda_platform = "sbsa"
-git-tree-sha1 = "5c5ca3550181a8f235324cd24a004d07f4d92586"
+git-tree-sha1 = "611be6f3bb7a2b82d8ec62d87bf14799d4e1632c"
 lazy = true
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[Libxc_GPU.download]]
-    sha256 = "2ad0eb81f83a346a3d28f76195b70115342a9833b610e400422d653219928e4b"
-    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+1/Libxc_GPU.v7.0.0.aarch64-linux-gnu-libgfortran5-cuda_platform+sbsa-cuda+12.2.tar.gz"
+    sha256 = "e2dd3933bd697db54d5d63db57ac5cd6d108473edce2701cff522797bd8f83f2"
+    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+2/Libxc_GPU.v7.0.0.aarch64-linux-gnu-libgfortran5-cuda_platform+sbsa-cuda+12.2.tar.gz"
 [[Libxc_GPU]]
 arch = "x86_64"
 cuda = "12.3"
-git-tree-sha1 = "ffe9da994c4537b908827715483b7bfef001b5c1"
+git-tree-sha1 = "e9077c36b1f40bc086e70d6b23a9f4c36c4592f8"
 lazy = true
 libc = "glibc"
 libgfortran_version = "3.0.0"
 os = "linux"
 
     [[Libxc_GPU.download]]
-    sha256 = "84ddcc9b349b74978a0180fa426a68f202d66533e946a6adacdcf2f237db06db"
-    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+1/Libxc_GPU.v7.0.0.x86_64-linux-gnu-libgfortran3-cuda+12.3.tar.gz"
+    sha256 = "f54b0374f82d19199444df40f9d7d1bc3297501cc561de7a1a9e03acb3e4c6a7"
+    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+2/Libxc_GPU.v7.0.0.x86_64-linux-gnu-libgfortran3-cuda+12.3.tar.gz"
 [[Libxc_GPU]]
 arch = "x86_64"
 cuda = "12.3"
-git-tree-sha1 = "4a6fbbd90963025b433ec59496a317d1181c8db3"
+git-tree-sha1 = "e3527ac97d7680414e9aa00cf66be9f5892bff62"
 lazy = true
 libc = "glibc"
 libgfortran_version = "4.0.0"
 os = "linux"
 
     [[Libxc_GPU.download]]
-    sha256 = "bb4fd680479de256eb28f0b3ffccfeb0a8b5818e49e1c71eecef26108aa036f1"
-    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+1/Libxc_GPU.v7.0.0.x86_64-linux-gnu-libgfortran4-cuda+12.3.tar.gz"
+    sha256 = "b3bfa6f24f22bf2a22199c84de164c7f9d1f695c614d713a940c9bf128d4dde7"
+    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+2/Libxc_GPU.v7.0.0.x86_64-linux-gnu-libgfortran4-cuda+12.3.tar.gz"
 [[Libxc_GPU]]
 arch = "x86_64"
 cuda = "12.3"
-git-tree-sha1 = "3942ce10d11ddf01d4261f639a257d006e82388f"
+git-tree-sha1 = "90cce273779ff07b40c5f0c8a44327a2fa037725"
 lazy = true
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[Libxc_GPU.download]]
-    sha256 = "7addae342029fa870ad9e221648d5ce64f1c188af02e2a396de61dceaa4dec51"
-    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+1/Libxc_GPU.v7.0.0.x86_64-linux-gnu-libgfortran5-cuda+12.3.tar.gz"
+    sha256 = "3ff452fc5b1ade440ddc29c5bb347f9076c85edbfd11f0ebfa17d479567e3da1"
+    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+2/Libxc_GPU.v7.0.0.x86_64-linux-gnu-libgfortran5-cuda+12.3.tar.gz"
 [[Libxc_GPU]]
 arch = "aarch64"
 cuda = "12.3"
 cuda_platform = "sbsa"
-git-tree-sha1 = "c081167accf8b8e95f989d07322f28501cda3734"
+git-tree-sha1 = "d408b5ecccb6cf04a563dca3c5f1a05f57d9a97d"
 lazy = true
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[Libxc_GPU.download]]
-    sha256 = "65d58ba860ab6335970f3354ae7b4ea0ac6d61b9969a472cb00f42d9ec7fea5f"
-    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+1/Libxc_GPU.v7.0.0.aarch64-linux-gnu-libgfortran5-cuda_platform+sbsa-cuda+12.3.tar.gz"
+    sha256 = "a3d68a76740239467cbf83c278ee84927bf600ad912b0cdba5dd3ff525cba0df"
+    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+2/Libxc_GPU.v7.0.0.aarch64-linux-gnu-libgfortran5-cuda_platform+sbsa-cuda+12.3.tar.gz"
 [[Libxc_GPU]]
 arch = "x86_64"
 cuda = "12.4"
-git-tree-sha1 = "7874c3dc143eead355dda0bf5a515656e05cc085"
+git-tree-sha1 = "f33fe267f8e72e509db45eb9d60750177adf0d7c"
 lazy = true
 libc = "glibc"
 libgfortran_version = "3.0.0"
 os = "linux"
 
     [[Libxc_GPU.download]]
-    sha256 = "7862e35f2aa6c2f6ebd033e64d3aed8cb0ad681f79d1db52207e348fcbfc1362"
-    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+1/Libxc_GPU.v7.0.0.x86_64-linux-gnu-libgfortran3-cuda+12.4.tar.gz"
+    sha256 = "b5ccc926dffbec5cf1af90bfa07ef4467a00ecc66baff56423d72b6f1a036a12"
+    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+2/Libxc_GPU.v7.0.0.x86_64-linux-gnu-libgfortran3-cuda+12.4.tar.gz"
 [[Libxc_GPU]]
 arch = "x86_64"
 cuda = "12.4"
-git-tree-sha1 = "d20bc77b40e969f217f0d06036b8fa6eb43f1a03"
+git-tree-sha1 = "5b335c1df4cf64e84edef857cafb3bf6cf24ccab"
 lazy = true
 libc = "glibc"
 libgfortran_version = "4.0.0"
 os = "linux"
 
     [[Libxc_GPU.download]]
-    sha256 = "7fea4f1414dd1d324d192428e972ee34fa24840e2316beeb24929036e38bda02"
-    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+1/Libxc_GPU.v7.0.0.x86_64-linux-gnu-libgfortran4-cuda+12.4.tar.gz"
+    sha256 = "71470b85bc1f140d183da45c147cb94806e28bfa2fe19326a8cfa337f7685b13"
+    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+2/Libxc_GPU.v7.0.0.x86_64-linux-gnu-libgfortran4-cuda+12.4.tar.gz"
 [[Libxc_GPU]]
 arch = "x86_64"
 cuda = "12.4"
-git-tree-sha1 = "83e8aa95fe276e67ff2ecc50d2a3156234b98d12"
+git-tree-sha1 = "292873558c32017026b11d5b8317db7063ba882c"
 lazy = true
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[Libxc_GPU.download]]
-    sha256 = "e028c0e1d2c9dea7bd211a4d83fc196012f367de619497574585e72a8c0d562e"
-    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+1/Libxc_GPU.v7.0.0.x86_64-linux-gnu-libgfortran5-cuda+12.4.tar.gz"
+    sha256 = "3be16540baaccc2e8c6a21649ec7dd6cb10a16584568f3517eea86a191e33f21"
+    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+2/Libxc_GPU.v7.0.0.x86_64-linux-gnu-libgfortran5-cuda+12.4.tar.gz"
 [[Libxc_GPU]]
 arch = "aarch64"
 cuda = "12.4"
 cuda_platform = "jetson"
-git-tree-sha1 = "0c88e0fcf8f5013772287a4aa1ba51bc77f4a16d"
+git-tree-sha1 = "c1281df1fbf87d3501717a68e278260d58526e36"
 lazy = true
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[Libxc_GPU.download]]
-    sha256 = "68f50dfdeaec11405502dc072cf757d2403dd6122091922f62556f0fa291266a"
-    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+1/Libxc_GPU.v7.0.0.aarch64-linux-gnu-libgfortran5-cuda_platform+jetson-cuda+12.4.tar.gz"
+    sha256 = "c6996ff414d58c89e9d54a4aa9680d21f16bf9c0cecfbe380945556615d4e992"
+    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+2/Libxc_GPU.v7.0.0.aarch64-linux-gnu-libgfortran5-cuda_platform+jetson-cuda+12.4.tar.gz"
 [[Libxc_GPU]]
 arch = "aarch64"
 cuda = "12.4"
 cuda_platform = "sbsa"
-git-tree-sha1 = "6ff20bf48111feb7da0188a04f59122d2f961e74"
+git-tree-sha1 = "363275fe54b9fe86aad4365060af9fc9503230b9"
 lazy = true
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[Libxc_GPU.download]]
-    sha256 = "39e4bb575efca5d640d0169dddb424355ce65799a55079fd7e2838629d192f54"
-    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+1/Libxc_GPU.v7.0.0.aarch64-linux-gnu-libgfortran5-cuda_platform+sbsa-cuda+12.4.tar.gz"
+    sha256 = "55dbbf2d4dc52185b7e713960cdde1ca703ff8ceddc1c774751c188fbd26bb93"
+    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+2/Libxc_GPU.v7.0.0.aarch64-linux-gnu-libgfortran5-cuda_platform+sbsa-cuda+12.4.tar.gz"
 [[Libxc_GPU]]
 arch = "x86_64"
 cuda = "12.5"
-git-tree-sha1 = "6c60a23d4942b0f7fef516cf1c9acb904ba4ac18"
+git-tree-sha1 = "44070cd02f97b4e858344c9170134eef98344e46"
 lazy = true
 libc = "glibc"
 libgfortran_version = "3.0.0"
 os = "linux"
 
     [[Libxc_GPU.download]]
-    sha256 = "74a84d949edaf9d7e7287c7177b067c323bb3a466ec6da9b846cd16ad1b63c8d"
-    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+1/Libxc_GPU.v7.0.0.x86_64-linux-gnu-libgfortran3-cuda+12.5.tar.gz"
+    sha256 = "68db31c6344ca934f06a8af24caa4975a0d86e7885c2602439476761313a1b0e"
+    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+2/Libxc_GPU.v7.0.0.x86_64-linux-gnu-libgfortran3-cuda+12.5.tar.gz"
 [[Libxc_GPU]]
 arch = "x86_64"
 cuda = "12.5"
-git-tree-sha1 = "021f135254f1ef6a0a3dc2c7fb0dd627163cc299"
+git-tree-sha1 = "70fdcc77dc8d231ed584d270405ffa7b0e6cd63a"
 lazy = true
 libc = "glibc"
 libgfortran_version = "4.0.0"
 os = "linux"
 
     [[Libxc_GPU.download]]
-    sha256 = "b92f1110d186f72e52cf5ee5ffac2b3bef41e74f8fe3556f5c5fa45b8070e467"
-    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+1/Libxc_GPU.v7.0.0.x86_64-linux-gnu-libgfortran4-cuda+12.5.tar.gz"
+    sha256 = "d5ae694d1d678c98bd53e319b593a0e922b29343ce2ab349f4babec871ed74c7"
+    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+2/Libxc_GPU.v7.0.0.x86_64-linux-gnu-libgfortran4-cuda+12.5.tar.gz"
 [[Libxc_GPU]]
 arch = "x86_64"
 cuda = "12.5"
-git-tree-sha1 = "c63165c06a639e8b7a467bbacb88ea1da3135701"
+git-tree-sha1 = "bde204c953e806d20cd81492740d8d9d5f8c8f26"
 lazy = true
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[Libxc_GPU.download]]
-    sha256 = "2961f52ac19812e281f980f9e289991cad820cdd8ac4dee39392a19055e6ad2d"
-    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+1/Libxc_GPU.v7.0.0.x86_64-linux-gnu-libgfortran5-cuda+12.5.tar.gz"
+    sha256 = "46be616d8bccae8635f5db356277ef8b0ef13ad88f9ef2e11ca6f2b66296a1ab"
+    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+2/Libxc_GPU.v7.0.0.x86_64-linux-gnu-libgfortran5-cuda+12.5.tar.gz"
 [[Libxc_GPU]]
 arch = "aarch64"
 cuda = "12.5"
 cuda_platform = "jetson"
-git-tree-sha1 = "a92b1823875a08f9a74e3f23d86da160457dd973"
+git-tree-sha1 = "27fc1d33f357d5fbe1a1a1d77c391125717d0c8d"
 lazy = true
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[Libxc_GPU.download]]
-    sha256 = "b8f8937a70de996e6cff0dcaaa63fe67bc3fcc2a78a4dd73e9ef98ce3aefc207"
-    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+1/Libxc_GPU.v7.0.0.aarch64-linux-gnu-libgfortran5-cuda_platform+jetson-cuda+12.5.tar.gz"
+    sha256 = "658972ef63dfff24a820d45d69cb4c0dba87b88f7b69071bc6416deb2fe20ad6"
+    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+2/Libxc_GPU.v7.0.0.aarch64-linux-gnu-libgfortran5-cuda_platform+jetson-cuda+12.5.tar.gz"
 [[Libxc_GPU]]
 arch = "aarch64"
 cuda = "12.5"
 cuda_platform = "sbsa"
-git-tree-sha1 = "3753299cc43d4b1866a7cfdc161ef2cae9692b93"
+git-tree-sha1 = "e9356507bcd4c99b46350b83581222865ac3fff8"
 lazy = true
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[Libxc_GPU.download]]
-    sha256 = "d0dbb44770174784c34dfa04752ae7db7ad5110214d1f2e44d558546b2175c03"
-    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+1/Libxc_GPU.v7.0.0.aarch64-linux-gnu-libgfortran5-cuda_platform+sbsa-cuda+12.5.tar.gz"
+    sha256 = "019dd36217323e55516ba1ed4f02793d9e3c2e25bc093270fd023d115a7f1935"
+    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+2/Libxc_GPU.v7.0.0.aarch64-linux-gnu-libgfortran5-cuda_platform+sbsa-cuda+12.5.tar.gz"
 [[Libxc_GPU]]
 arch = "x86_64"
 cuda = "12.6"
-git-tree-sha1 = "57bffe24bc2fdb47cfd7abfd73c286e6d9b1b9ec"
+git-tree-sha1 = "23e23959e374eb09af3ec1df07a76f213911db49"
 lazy = true
 libc = "glibc"
 libgfortran_version = "3.0.0"
 os = "linux"
 
     [[Libxc_GPU.download]]
-    sha256 = "73a15081085ebdc098b9a5748b67a2059c99124b08e8e54e0cc02310ec82ed1c"
-    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+1/Libxc_GPU.v7.0.0.x86_64-linux-gnu-libgfortran3-cuda+12.6.tar.gz"
+    sha256 = "0f57433f87435149613bdb156831abbf8636e5ceb6b5f427c4d3f4670fb64d14"
+    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+2/Libxc_GPU.v7.0.0.x86_64-linux-gnu-libgfortran3-cuda+12.6.tar.gz"
 [[Libxc_GPU]]
 arch = "x86_64"
 cuda = "12.6"
-git-tree-sha1 = "aec01de9a0a21a14de552824f8794d5a132b73cb"
+git-tree-sha1 = "89bef0db63253fab3006e2b6c7a8ac14a3885f8a"
 lazy = true
 libc = "glibc"
 libgfortran_version = "4.0.0"
 os = "linux"
 
     [[Libxc_GPU.download]]
-    sha256 = "5947682486e8c87e4149982536423542453709de287e46d5d91e3909cb5816ac"
-    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+1/Libxc_GPU.v7.0.0.x86_64-linux-gnu-libgfortran4-cuda+12.6.tar.gz"
+    sha256 = "ce5d73eb313eb6c0a4a783326d7c5bade15e317406a86fe5c75f30887b2b8b51"
+    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+2/Libxc_GPU.v7.0.0.x86_64-linux-gnu-libgfortran4-cuda+12.6.tar.gz"
 [[Libxc_GPU]]
 arch = "x86_64"
 cuda = "12.6"
-git-tree-sha1 = "61942ea7c69a6138fe6c5e307a75a0b99a2abe29"
+git-tree-sha1 = "1e590aa286ce1e251ea01de3ae8484329acf9bed"
 lazy = true
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[Libxc_GPU.download]]
-    sha256 = "091dd3f56c00cace32e9a44356603fd143683bb951e64575656e06648ec21643"
-    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+1/Libxc_GPU.v7.0.0.x86_64-linux-gnu-libgfortran5-cuda+12.6.tar.gz"
+    sha256 = "f41d136e7763a0557c7026339f8c69fee2887660915e9f5e1599ebc5cf5f327a"
+    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+2/Libxc_GPU.v7.0.0.x86_64-linux-gnu-libgfortran5-cuda+12.6.tar.gz"
 [[Libxc_GPU]]
 arch = "aarch64"
 cuda = "12.6"
 cuda_platform = "jetson"
-git-tree-sha1 = "30d1d169cf3d5a6279543e60a4d52b28b00513ac"
+git-tree-sha1 = "cf2d8dc0e083c2c40f6584d82b5751b2e49af1f6"
 lazy = true
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[Libxc_GPU.download]]
-    sha256 = "74f42d8667f9b0b81e051df156a0a95174f5492e632a20214c990739654419cb"
-    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+1/Libxc_GPU.v7.0.0.aarch64-linux-gnu-libgfortran5-cuda_platform+jetson-cuda+12.6.tar.gz"
+    sha256 = "a77916579a449795c8f570fa692c38a6ada4f5a636bb19c97b3c10f395d5f768"
+    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+2/Libxc_GPU.v7.0.0.aarch64-linux-gnu-libgfortran5-cuda_platform+jetson-cuda+12.6.tar.gz"
 [[Libxc_GPU]]
 arch = "aarch64"
 cuda = "12.6"
 cuda_platform = "sbsa"
-git-tree-sha1 = "062bdec881114388e8b18e94342e71f1d847b93d"
+git-tree-sha1 = "02bf6a34ed085f2aec4dbd339b4ea2bfd808f0f4"
 lazy = true
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[Libxc_GPU.download]]
-    sha256 = "9df807216d0b21340134d9704cc5efed74218f3220387fb22d4f91e87b1ce0e6"
-    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+1/Libxc_GPU.v7.0.0.aarch64-linux-gnu-libgfortran5-cuda_platform+sbsa-cuda+12.6.tar.gz"
+    sha256 = "98b6dfbaa2fbeddee5809afbadde02cf69e155b136de954feb1528c5775d8209"
+    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+2/Libxc_GPU.v7.0.0.aarch64-linux-gnu-libgfortran5-cuda_platform+sbsa-cuda+12.6.tar.gz"
 [[Libxc_GPU]]
 arch = "x86_64"
 cuda = "12.8"
-git-tree-sha1 = "11e43d1f3418820cd0d2b414a0c45c30ad1b0680"
+git-tree-sha1 = "d7f0bff66ce20228a0722dea6ae0875f1c7f6f9e"
 lazy = true
 libc = "glibc"
 libgfortran_version = "3.0.0"
 os = "linux"
 
     [[Libxc_GPU.download]]
-    sha256 = "a1ed0dff6125f95ce89dbbfe2d298bf297c23d4e3180a7f521ad02cabe17407e"
-    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+1/Libxc_GPU.v7.0.0.x86_64-linux-gnu-libgfortran3-cuda+12.8.tar.gz"
+    sha256 = "c3919358eb2c817ecc887cba5cdb74eac9df2dac31158cc2a35dae85b1246575"
+    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+2/Libxc_GPU.v7.0.0.x86_64-linux-gnu-libgfortran3-cuda+12.8.tar.gz"
 [[Libxc_GPU]]
 arch = "x86_64"
 cuda = "12.8"
-git-tree-sha1 = "2c09bb2791e9ede8538bdb8636afd1b600cefdbb"
+git-tree-sha1 = "d6e4a9a948b7651043a45fe19c964b6b843269c4"
 lazy = true
 libc = "glibc"
 libgfortran_version = "4.0.0"
 os = "linux"
 
     [[Libxc_GPU.download]]
-    sha256 = "68eb5a81def26c8be8f0b1801b4e1321846a79d1a74805d10f62170fb11565d9"
-    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+1/Libxc_GPU.v7.0.0.x86_64-linux-gnu-libgfortran4-cuda+12.8.tar.gz"
+    sha256 = "c1d3d018416b7dea228b2379b2e40bbbf3318a381406cbbeab07ad79e268066d"
+    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+2/Libxc_GPU.v7.0.0.x86_64-linux-gnu-libgfortran4-cuda+12.8.tar.gz"
 [[Libxc_GPU]]
 arch = "x86_64"
 cuda = "12.8"
-git-tree-sha1 = "c8c1bc9f0a86849dd6c6cfda70fe107066a0a664"
+git-tree-sha1 = "3be7fcbeccef5eee3023c5b5af36cf41500d8f25"
 lazy = true
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[Libxc_GPU.download]]
-    sha256 = "f59b55ad1c97bd79b48e4fde9a4bb557ef59a3f29fe50f373dd63d20352e7c48"
-    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+1/Libxc_GPU.v7.0.0.x86_64-linux-gnu-libgfortran5-cuda+12.8.tar.gz"
+    sha256 = "a8ccef7323100561c571fb76945aa49fbcb47b88299141fecaa568d5eed66d96"
+    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+2/Libxc_GPU.v7.0.0.x86_64-linux-gnu-libgfortran5-cuda+12.8.tar.gz"
 [[Libxc_GPU]]
 arch = "aarch64"
 cuda = "12.8"
 cuda_platform = "jetson"
-git-tree-sha1 = "25c20e7772c7e3326c750daa1bf2580a3d332189"
+git-tree-sha1 = "2504a9cafe2968a42158e634ec7826cc2149166d"
 lazy = true
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[Libxc_GPU.download]]
-    sha256 = "281b08da90ba3152e6e00358e4d032d14377cac4a562aee2010176bdfdae1828"
-    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+1/Libxc_GPU.v7.0.0.aarch64-linux-gnu-libgfortran5-cuda_platform+jetson-cuda+12.8.tar.gz"
+    sha256 = "59ffdec4a2500f3d5c97aa7e152d3eea63348afff9e279466e77cd4f021e7923"
+    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+2/Libxc_GPU.v7.0.0.aarch64-linux-gnu-libgfortran5-cuda_platform+jetson-cuda+12.8.tar.gz"
 [[Libxc_GPU]]
 arch = "aarch64"
 cuda = "12.8"
 cuda_platform = "sbsa"
-git-tree-sha1 = "17ec74f4c81085903741310047af4244b02955a0"
+git-tree-sha1 = "3b1517e735bd20ff5a12cdcd0b4cd229fce20f8b"
 lazy = true
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[Libxc_GPU.download]]
-    sha256 = "16a537999f270558fc8e8551990807bb45cafd34abca37ceff7304693cb88766"
-    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+1/Libxc_GPU.v7.0.0.aarch64-linux-gnu-libgfortran5-cuda_platform+sbsa-cuda+12.8.tar.gz"
+    sha256 = "1b7d6e918d309f2a5f578eb619c65e67b60e455bbb0783776e447d7ec431fd37"
+    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+2/Libxc_GPU.v7.0.0.aarch64-linux-gnu-libgfortran5-cuda_platform+sbsa-cuda+12.8.tar.gz"
 [[Libxc_GPU]]
 arch = "x86_64"
 cuda = "12.9"
-git-tree-sha1 = "4cc6e27895b1d75ecde5f6c54a3e058d0ce74653"
+git-tree-sha1 = "737a5095026bed2de36bf481be018cb4ccd9a2a7"
 lazy = true
 libc = "glibc"
 libgfortran_version = "3.0.0"
 os = "linux"
 
     [[Libxc_GPU.download]]
-    sha256 = "6cd553723165395513ab8a477528d93b257809362dfdefb3b3d7702c8eb09d2a"
-    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+1/Libxc_GPU.v7.0.0.x86_64-linux-gnu-libgfortran3-cuda+12.9.tar.gz"
+    sha256 = "8901ded60e8b983b54296f3b7bb110c923bd55ed97edfc0617c70d905eff1277"
+    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+2/Libxc_GPU.v7.0.0.x86_64-linux-gnu-libgfortran3-cuda+12.9.tar.gz"
 [[Libxc_GPU]]
 arch = "x86_64"
 cuda = "12.9"
-git-tree-sha1 = "b11d0ddd988545840d6cd622f42cdee6b6966250"
+git-tree-sha1 = "575bf75ab21ee475c9cff4925663ae3959497c6b"
 lazy = true
 libc = "glibc"
 libgfortran_version = "4.0.0"
 os = "linux"
 
     [[Libxc_GPU.download]]
-    sha256 = "98eced8860ff0198b124d00bb3116c2ade8dd522cd3b5af2bdd9d5209bfc0090"
-    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+1/Libxc_GPU.v7.0.0.x86_64-linux-gnu-libgfortran4-cuda+12.9.tar.gz"
+    sha256 = "32a0b898df0bde3c43f490ce475fbc6d568fae326494e729308354e9293145b4"
+    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+2/Libxc_GPU.v7.0.0.x86_64-linux-gnu-libgfortran4-cuda+12.9.tar.gz"
 [[Libxc_GPU]]
 arch = "x86_64"
 cuda = "12.9"
-git-tree-sha1 = "b373d3e2e8819a7726ffa0a1f920bd81b452b2ba"
+git-tree-sha1 = "d48630e363b20d7b966abc8df8cbc2008e09be53"
 lazy = true
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[Libxc_GPU.download]]
-    sha256 = "ca0b2ad550e5cca87e4a39e48c7e28b5fb49967327f640562fe7695d201b6857"
-    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+1/Libxc_GPU.v7.0.0.x86_64-linux-gnu-libgfortran5-cuda+12.9.tar.gz"
+    sha256 = "5cbf446c4771a43b5a52f72575f49accb003ee008648ece0c515a65e6e8f018d"
+    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+2/Libxc_GPU.v7.0.0.x86_64-linux-gnu-libgfortran5-cuda+12.9.tar.gz"
 [[Libxc_GPU]]
 arch = "aarch64"
 cuda = "12.9"
 cuda_platform = "jetson"
-git-tree-sha1 = "e0fb55025628ee2bce02dac866c9efc66f6ba0b4"
+git-tree-sha1 = "6bf72f5705a313df2061c755922e0efd0e4ac92b"
 lazy = true
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[Libxc_GPU.download]]
-    sha256 = "6ec89f1eb2ca660997b61c85e8e39209980ac04ac473a1dcf485176260a42449"
-    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+1/Libxc_GPU.v7.0.0.aarch64-linux-gnu-libgfortran5-cuda_platform+jetson-cuda+12.9.tar.gz"
+    sha256 = "56944b38118dce3ef2a433f4196bdf3465f22ff020237134a61805130738debd"
+    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+2/Libxc_GPU.v7.0.0.aarch64-linux-gnu-libgfortran5-cuda_platform+jetson-cuda+12.9.tar.gz"
 [[Libxc_GPU]]
 arch = "aarch64"
 cuda = "12.9"
 cuda_platform = "sbsa"
-git-tree-sha1 = "17473e8eba848ed598f16882c98227075f55c4bb"
+git-tree-sha1 = "5e2dd6e4bc2a15f8c00ac6257e86e1f214f76e17"
 lazy = true
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[Libxc_GPU.download]]
-    sha256 = "40dfa031f6d46a4571334ab460a041067eda8090207ca19115ab38b2e62bff2f"
-    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+1/Libxc_GPU.v7.0.0.aarch64-linux-gnu-libgfortran5-cuda_platform+sbsa-cuda+12.9.tar.gz"
+    sha256 = "6c67f06363501e4b3c53f623141c05e0b04006794c8da9815782f4cc07820e2c"
+    url = "https://github.com/JuliaBinaryWrappers/Libxc_GPU_jll.jl/releases/download/Libxc_GPU-v7.0.0+2/Libxc_GPU.v7.0.0.aarch64-linux-gnu-libgfortran5-cuda_platform+sbsa-cuda+12.9.tar.gz"
